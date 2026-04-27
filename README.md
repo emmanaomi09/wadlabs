@@ -20,19 +20,31 @@ php/
 
 ## The Adventurer (Me)
 
+<<<<<<< HEAD
 <h2 align="center">Emma Naomi</h2>
+=======
+<h2 align="center">Emma Naomi Wangui Mwangi</h2>
+>>>>>>> 306f5dcd66400c7f17bd39a27010f196c8629616
 <table>
   <tbody>
     <tr>
       <td><b>Information</b></td>
       <td width="50%" rowspan="4">
+<<<<<<< HEAD
         <img alt="Photo" src="assets/imageshttps://su-sso.strathmore.edu/web/photos/318599.jpg" />
+=======
+        <img alt="Photo" src="assets/images/[REPLACE_WITH_IMAGE_NAME.EXT](https://su-sso.strathmore.edu/web/photos/318599.jpg)" />
+>>>>>>> 306f5dcd66400c7f17bd39a27010f196c8629616
       </td>
     </tr>
     <tr>
       <td>
         <ul>
+<<<<<<< HEAD
           <li>Emma</li>
+=======
+          <li>Emma </li>
+>>>>>>> 306f5dcd66400c7f17bd39a27010f196c8629616
           <li>219122</li>
           <li>emmanaomi.mwangi@strathmore.edu</li>
         </ul>
