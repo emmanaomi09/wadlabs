@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+         <meta charset="UTF-8">
+        <title>My Developer Resume</title>
+</head>
+<body>
+    <header>
+        <table width="100" border="1">
+            <tr>
+                 <td witdth="150">
+                    <img src="profile.png" alt="Profile Photo" width="120">
+                 </td>
+                 <td>
+                    <h1>Emma Naomi Wangui</h1>
+                    <p><strong>Business Information Technology</strong></p>
+                    <p> I am a software developer at microsoft and currently 
+                    founding my company</p>
+                 </td>
+                 <td width="250" valign="top">
+                    <strong>Contact</strong>
+                    <ul>
+                        <li>emmanaomi.mwangi@strathmore.edu</li>
+                        <li>+254 89090606</li>
+                        <li>Nairobi, KE</li>
+                        <li><a href="https://github.com">github.com/you</a></li>
+                    </ul>
+                 </td>
+            </tr>
+        </table>
+    </header>        
+    
+    <hr> <main>
+        <table width="100%" border="0" cellpadding="10">
+            <tr>
+                <td width="70%" valign="top">  
+     
+                    <article> 
+        
+                        <section>
+                             <h2>WORK EXPERIENCE</h2>
+                             <h3>Job Title</h3>
+                             <a href="https://amazon.com">amazon</a>
+                             <br>
+                             <em>07/2017-Present</em>
+                            <ul>
+            
+                            <li>Successfully developed cloud solutions</li>
+            </ul>
+        </section>    
+        </main>
+    </body>
+</html>   
+           
+            <table border="1">
+             
+             </table> 
+         <main>
+
+
