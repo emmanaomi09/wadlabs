@@ -202,7 +202,7 @@ nav ul li a:hover{
         transition: border-color 0.3s ease;
     }
 
-    p{
+    p, h4{
         color: var(--col-cream);
     }
     h5{
@@ -221,4 +221,26 @@ nav ul li a:hover{
         border-bottom-color:var(--col-amber) ;
         border-bottom-style: solid;
         border-bottom-width: 2px ;
+    }
+
+    main ul, main ol{
+        padding-left: 24px;
+        color: var(--col-cream);
+    }
+    main li{
+        margin-bottom: 4px;
+    }
+
+    /*pseudo-class selectors*/
+    li:first-child{
+        color: var(--col-pink-soft);
+        font-weight: bold;
+    }
+    /*pseudo-element selectors*/
+    main ul li::marker{
+        
+        color: var(--col-cyan);
+    }
+    main ol li::marker{
+        color: var(--col-coral);
     }
