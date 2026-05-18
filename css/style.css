@@ -72,9 +72,59 @@ body{
     font-size: 12px;
     font-weight: 400 /*normal, bold...*/;
     font-style :normal;
+    background-color:var(--col-cream) ;
+    /*shorthand*/
+    margin: 0;
+    /*longhand version*/
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-right: 0;
+    margin-left: 0;
+    /*height btwn lines*/
+    line-height: 1.7;
 
 }
 /*group selector*/
 h1, h2{
     font-family: 'Young Serif' ,serif;
+}
+header{
+    padding-top: 5px;
+    padding-bottom: 20px;
+    text-align: center;
+
+    border-bottom-width:2px ;
+    border-bottom-style: solid;
+    border-bottom-color: var(--col-cyan);
+
+    text-align: center;
+   
+}
+/*various ways of selecting the main heading (h1) given our 
+html h1 (element)
+#main heading (id)
+headings (class)
+descendant selector (all elements within another element)
+*/
+heading h1{
+    /*units
+    */
+    font-size: 3.5em; /*3.5 times 16px, parent font sixe*/
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    color: var(--col-coral);
+
+    margin-left: 8px;
+    margin-bottom: 0;
+    margin-top: 0;
+    margin-right: 0;
+}
+/*
+directt child selector
+
+*/
+header > b{
+    color: var(--col-sunset);
+    letter-spacing: 2px;
+    font-size: 0.95em;/* relative to the parents font size*/
 }
