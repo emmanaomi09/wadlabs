@@ -244,3 +244,21 @@ nav ul li a:hover{
     main ol li::marker{
         color: var(--col-coral);
     }
+
+    img {
+        max-width: 100%; /*parent*/
+        border-radius: 10px;
+    }
+    footer{
+        text-align: center;
+       
+    }
+    footer p{
+        color: var(--col-muted);
+    }
+
+    hr{
+        
+        border-top: 1px solid var(--col-cyan);
+       
+    }
