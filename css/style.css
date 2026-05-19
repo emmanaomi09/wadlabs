@@ -72,6 +72,7 @@ body{
     font-size: 12px;
     font-weight: 400 /*normal, bold...*/;
     font-style :normal;
+    font-display: var(--col-pink-soft);
     background-color:var(--col-cream) ;
     /*shorthand*/
     margin: 0;
@@ -120,7 +121,7 @@ heading h1{
     margin-right: 0;
 }
 /*
-directt child selector
+direct child selector
 
 */
 header > b{
@@ -261,4 +262,14 @@ nav ul li a:hover{
         
         border-top: 1px solid var(--col-cyan);
        
+    }
+    /*character grid*/
+    .character-grid{
+        display: grid;
+        grid-template-columns: 1fr 1fr; /*2 equal columns*/
+        gap: 10px;
+    }
+
+    article h4{
+        border-bottom: 2px solid var(--col-coral);
     }
