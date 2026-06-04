@@ -113,7 +113,7 @@ heading h1{
     font-size: 3.5em; /*3.5 times 16px, parent font sixe*/
     letter-spacing: 8px;
     text-transform: uppercase;
-    color: var(--col-coral);
+    color: var(--col-sunset);
 
     margin-left: 8px;
     margin-bottom: 0;
