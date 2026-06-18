@@ -125,7 +125,7 @@ student.addAttendance();//add attendance by 1
 console.log(student.attendance); //21
 
 //array of objects
-let bbit_2b_students = [
+const bbit_2b_students = [
     {adm: 1219122 , name: "Emma"},
     {adm: 1219122 , name: "Naomi"},
     {adm: 1219122 , name: "Wangui"},
@@ -133,7 +133,7 @@ let bbit_2b_students = [
 ];
 
 //Print out the names of all students in bbit 2b using a loop
-bbit_2b.forEach(function(student){
+bbit_2b_students.forEach(function(student){
     console.log("student:", student.name);
 });
 
@@ -148,7 +148,7 @@ console.log(Object.values(student));
 //getting both keys and values of the object as an array
 console.log(Object.entries(student));
 
-*JavaScript*
+/*JavaScript*/
 //@TODO: Show looping objects
 //getting the keys  of an object as an array
 console.log(Object.keys(student)); //["name", "university", "age", "passed", "grade", "admission number", "course", "group", "attendance", "addAttendance"]
@@ -166,8 +166,7 @@ console.log(document );
 const heading = document.querySelector("h1");
 console.log(heading);
 
-const previewImage = document.querySelector("img");
-console.log(previewImage);
+
 
 const aboutSection = document.getElementById('about');
 console.log(aboutSection);
@@ -179,9 +178,62 @@ console.log(allSections);
 const allNavLinks = document.querySelectorAll('nav a');
 console.log(allNavLinks);
 
+
+
+
+//getting an element
 let aboutParagraph = document.querySelector("#about p");
 console.log(aboutParagraph);
 
 //change its text
 aboutParagraph.textContent = "This text was changed!";
 aboutParagraph.style.color = "red";
+
+//setting/setter - updating the page from js
+const previewImage = document.querySelector("img");
+console.log(previewImage);
+
+//via the DOM
+previewImage.setAttribute("title","New Title of Image");
+previewImage.setAttribute("alt","New alternate text for the image");
+console.log(previewImage.alt);
+console.log(previewImage.title);
+
+
+//Event Handling  - Events (user events - click, key events, scroll)
+
+//get the element of interest - button with an id of changeTextBtn
+let changeTextBtn = document.querySelector("#changeTextBtn");
+let demoText = document.querySelector("#demoText");
+
+//we are handling the click event for the button with an id of  changeTextBtn
+    changeTextBtn.addEventListener("click", function(event){
+    console.log("someone clicked me!");
+    demoText.textContent = "I have been changed when you clicked";
+    demoText.style.color = "orange";
+    demoText.style.fontSize =  "16px";
+});
+
+//use case 2 
+let highlightSectionsBtn = document.querySelector("#highlightSectionsBtn")
+highlightSectionsBtn.addEventListener("click", function(event){
+//one
+    document.querySelector("#about").classList.toggle("section-highlight");
+
+    //highlight all the sections
+    //document.querySelectorAll("section").classList.toggle("section-highlight")//
+
+    document.querySelectorAll("section").forEach(function(section){
+        section.classList.toggle("section-highlight");
+    });
+    
+});
+
+// get the textbox with id nameInput
+document.querySelector("#nameInput").addEventListener("input",function(event){
+
+
+document.querySelector("#nameOutput").textContent = 
+"Hello " +  document.querySelector("#nameInput").value + "!";
+
+    });
