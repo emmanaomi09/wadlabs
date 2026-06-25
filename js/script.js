@@ -271,7 +271,7 @@ let keyOutput = document.querySelector("#keyOutput");
 //we have attached it to the entire page not just one elemnt
 document.addEventListener("keydown",function(event){
     //updating the paragraph
-    keyOutputParagraph.textContent = "You pressed: "+event.key;
+    keyOutputParagraph.textContent = `You pressed: event.key}`;
 });
 
 //case 6 - todo list, wish list
@@ -289,7 +289,7 @@ wishListButton.addEventListener("click",function(event){
     console.log(wishListInputValue);
 
     //update the list if the wishListInputValue !=null
-if(wishlistInputValue != null){
+if(wishListInputValue!= null){
     //console.log(wishlistInputValue);
     let li = document.createElement("li");
     let button = document.createElement("button");
@@ -302,6 +302,83 @@ if(wishlistInputValue != null){
 
     //finally we clear what the user typed in the input field
     wishListInput.value = "";
+    }
+});
+
+//case 6b - removing items from the wish list   
+let deleteButtons = document.querySelectorAll("#wishlistItems button");
+//console.log("deleteButtons");
+
+//iterate a.k.a loop through the buttons
+deleteButtons.forEach(button =>{
+button.addEventListener("click", event => {
+    //console.log("delete button clicked!");
     
-}
+    //in css
+    //how do we get the first list item in an unordered list
+    //given that the ul has an id of #wishlistItems
+    //#wishlistItems Li
+    //#wishlistItems Li
+    //#wishlistItems Li
+
+    //querySelector - returns the first matching element
+    //let first_li = document.querySelector("#wishlistItems li"); //first one
+    //first_li.remove();
+    //for one or for many
+    //<li><button>Delete</button></li>
+    //@TODO , how do you use parent, parentElement
+
+    button.closest("li").remove();
+    //button.parentElement.remove();
+
+});
+});
+
+//case 7 - submit form / validation
+//show that someone filled the form
+let submitButton = document.querySelector("#feedbackForm button");
+let feedbackForm = document.querySelector("#feedbackForm");
+feedbackForm.addEventListener("submit" , event => {
+    //prevent the form from being submitted normally
+    event.preventDefault();
+
+    //console.log("submit button clicked!");
+
+    //get the values filled in the form
+    const name = document.querySelector("#fanName");//name
+    const email = document.querySelector("#fanEmail");//email
+    const message = document.querySelector("#fanMessage");//message, trxtArea
+
+    feedbackOutput.innerHTML = 
+    "<strong>Thank you for your feedback!</strong><br>" +  
+    "<p>Name: " + name.value + "</p>" +
+    "<p>Email: " + email.value + "</p>" +
+    "<p>Message: " + message.value + "</p>";
+
+    //clear the form fields
+    name.value = "";
+    email.value = "";
+    message.value = "";
+
+    //add success message to the output div
+    feedbackOutpuut.classList.add("success-text");
+
+});
+
+//forgotten
+let resetButton = document.querySelector("#resetBtn");
+resetButton.addEventListener("click", event => {
+    // undo the changed text
+    demoText.textContent = 
+    "Click the button to modify this text using JavaScript!";
+    demoText.style.color = "black";
+    demoText.style.fontSize = "16px";
+
+    //undo the highlighted sections
+    //toggle will remove
+    document.querySelectorAll("section").forEach(function(section){
+        section.classList.remove("section-highlight");
+    });
+    
+
 });
